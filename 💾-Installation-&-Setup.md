@@ -91,10 +91,3 @@ If the application fails to connect to MySQL:
 ✔ Verify that `db_connector.py` has the correct **host, user, password, and database name**.  
 
 ---
-
-✅ **Next Steps:**  
-- 📜 [Schema Overview](https://github.com/your-repo/wiki/Schema) – Learn about database structure.  
-- 📊 [How It Works](https://github.com/your-repo/wiki/How-It-Works) – Understand heatmap and filtering.  
-- 🚀 [Insights & Correlations](https://github.com/your-repo/wiki/Insights) – Explore data-driven findings.  
-
----

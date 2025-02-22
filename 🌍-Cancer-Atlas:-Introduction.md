@@ -1,5 +1,3 @@
-# 🌍 Cancer Atlas: Introduction  
-
 ## 📌 Overview  
 Cancer Atlas is a **data-driven research tool** designed to explore the **relationship between socioeconomic factors, environmental conditions, and cancer rates** across U.S. states.  
 

@@ -166,10 +166,3 @@ These indexes were added to **optimize query performance**:
 
 ---
 
-✅ **Next Steps:**  
-- 🔍 [Interaction with the Database](https://github.com/your-repo/wiki/Database-Interaction) – Learn how queries are executed.  
-- 📊 [Heatmap & Filtering](https://github.com/your-repo/wiki/How-It-Works) – Understand how data is visualized.  
-- 🚀 [Insights & Correlations](https://github.com/your-repo/wiki/Insights) – Explore real-world trends.  
-
----
-💡 **Need help?** Open an issue or check our [Wiki Home](https://github.com/your-repo/wiki).  

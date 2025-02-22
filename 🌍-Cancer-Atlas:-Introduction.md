@@ -27,10 +27,3 @@ By integrating diverse datasets from trusted sources like the **CDC, EPA, and Ce
 ✔ Intuitive **Flask-based web interface** with dynamic visualizations.  
 
 ---
-
-## 🚀 Next Steps  
-- 🔍 [How It Works](https://github.com/your-repo/wiki/How-It-Works) – Learn about the heatmap, filtering, and analysis process.  
-- 💾 [Installation & Setup](https://github.com/your-repo/wiki/Installation) – Get started with the database and app setup.  
-- 📊 [Insights & Correlations](https://github.com/your-repo/wiki/Insights) – Explore key findings from the data.  
-
-📌 **Ready to dive in? Let’s get started!**  

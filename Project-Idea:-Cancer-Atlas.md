@@ -1,15 +1,38 @@
-## 🌟 Project Overview  
-The **Cancer Atlas** project aims to analyze the relationships between **socioeconomic status, environmental factors, risk factors, and cancer rates** across U.S. states.  
+# 🌍 Cancer Atlas: Introduction  
 
-Our application serves as a **powerful research tool**, enabling **scientists and policymakers** to make **data-driven decisions** by uncovering patterns and connections within health, environmental, and economic data.  
+## 📌 Overview  
+Cancer Atlas is a **data-driven research tool** designed to explore the **relationship between socioeconomic factors, environmental conditions, and cancer rates** across U.S. states.  
+
+By integrating diverse datasets from trusted sources like the **CDC, EPA, and Census Bureau**, the application provides **interactive visualizations, advanced filtering, and deep insights** to help **scientists and policymakers** make **informed decisions**.  
 
 ---
 
 ## 🔑 Key Features  
-✅ **Analyzes over 45 million cancer cases** (incidence & mortality)  
-✅ **Advanced visualizations** – interactive heatmaps to explore trends and disparities  
-✅ **Comprehensive filtering** – adjust queries by demographics, socioeconomic data, and environmental metrics  
 
-By integrating **diverse datasets** and performing **in-depth analysis**, **Cancer Atlas** provides a **robust platform** for understanding the factors influencing cancer outcomes.  
+### 📊 **Comprehensive Cancer Data**  
+✔ **Over 45 million cancer cases** analyzed (incidence & mortality).  
+✔ Breakdown by **state, race, gender, and time period**.  
+
+### 🗺️ **Interactive Heatmap**  
+✔ View cancer incidence & mortality rates across **all U.S. states**.  
+✔ **Apply advanced filters** based on socioeconomic, demographic, and environmental factors.  
+✔ Normalized data using **max-min scaling** for clear comparisons.  
+
+### 📉 **Data Insights & Correlations**  
+✔ Analyze how **median income, insurance rates, and unemployment** affect cancer rates.  
+✔ Explore links between **smoking, physical inactivity, and cancer cases**.  
+✔ Investigate the **impact of air quality and CO₂ emissions** on different cancer types.  
+
+### 🛠️ **Flexible & User-Friendly Analysis**  
+✔ Customizable **data exports** for further research.  
+✔ **Real-time filtering** to refine search criteria.  
+✔ Intuitive **Flask-based web interface** with dynamic visualizations.  
 
 ---
+
+## 🚀 Next Steps  
+- 🔍 [How It Works](https://github.com/your-repo/wiki/How-It-Works) – Learn about the heatmap, filtering, and analysis process.  
+- 💾 [Installation & Setup](https://github.com/your-repo/wiki/Installation) – Get started with the database and app setup.  
+- 📊 [Insights & Correlations](https://github.com/your-repo/wiki/Insights) – Explore key findings from the data.  
+
+📌 **Ready to dive in? Let’s get started!**  

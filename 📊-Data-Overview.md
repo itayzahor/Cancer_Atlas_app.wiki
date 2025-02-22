@@ -142,11 +142,3 @@ The **Cancer Atlas** application follows a **modular approach** for handling dat
 ✔ **Reliability** – Ensures valid data retrieval & error handling.  
 
 ---
-
-✅ **Next Steps:**  
-- 🔍 [Schema Overview](https://github.com/your-repo/wiki/Schema) – Learn about the database structure.  
-- 📊 [Heatmap & Filtering](https://github.com/your-repo/wiki/How-It-Works) – Understand how data is visualized.  
-- 🚀 [Insights & Correlations](https://github.com/your-repo/wiki/Insights) – Explore real-world trends.  
-
----
-💡 **Need help?** Open an issue or check our [Wiki Home](https://github.com/your-repo/wiki).  

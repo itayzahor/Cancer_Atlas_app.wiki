@@ -3,8 +3,8 @@ The **Cancer Atlas** database schema organizes key datasets such as **cancer cas
 
 ---
 
-## 🗺️ Entity-Relationship Diagram (EER)  
-![EER diagram](photos/EER_diagram.png)
+## 🗺️ Entity-Relationship Diagram (EER)
+![EER Diagram](https://raw.githubusercontent.com/itayzahor/Cancer_Atlas_app/main/photos/cancer_atlas_EER_diagram.png)
 
 ---
 

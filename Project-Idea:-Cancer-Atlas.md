@@ -1,4 +1,3 @@
-# Project Idea: Cancer Atlas
 The Cancer Atlas project aims to analyze the relationships between socioeconomic status, environmental factors, risk factors, and cancer rates across U.S. states.
 
 Our application serves as a powerful research tool, enabling scientists and policymakers to make data-driven decisions by uncovering patterns and connections within health, environmental, and economic data.
